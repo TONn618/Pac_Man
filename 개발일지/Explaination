@@ -1,0 +1,8 @@
+Game Board class
+스코어, 이미지 다운로드 등 게임 전체를 다루는 class
+
+Tile class
+Player 와의 충돌 판정, item들 표기, 자신의 좌푯값 등 게임 플레이 배경에 깔리는 class
+
+Terrain:
+아이템, 플레이어, 유령을 제외한 길, 벽을 통칭하는 용어
